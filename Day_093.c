@@ -15,6 +15,6 @@ int main() {
     for(int i=0;a[i]&&a[i]!='\n';i++)if(!isspace((unsigned char)a[i]))f[(unsigned char)tolower(a[i])]++;
     for(int i=0;b[i]&&b[i]!='\n';i++)if(!isspace((unsigned char)b[i]))g[(unsigned char)tolower(b[i])]++;
     for(int i=0;i<256;i++)if(f[i]!=g[i])ok=0;
-    puts(ok?"Anagrams":"Not anagrams");
+    puts(ok?" Anagrams":"Not anagrams");
     return 0;
 }
