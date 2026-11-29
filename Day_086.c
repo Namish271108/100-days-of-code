@@ -6,6 +6,6 @@ int main() {
     fgets(s,sizeof(s),stdin);
     while(s[n]&&s[n]!='\n')n++;
     for(int i=0;i<n/2;i++)if(s[i]!=s[n-1-i])ok=0;
-    puts(ok?"Palindrome":"Not palindrome");
+    puts(ok?" Palindrome": "Not palindrome");
     return 0;
 }
